@@ -1,0 +1,3 @@
+﻿  ChatServer.cpp
+C:\Users\User\source\repos\ChatServer\ChatServer.cpp(60,77): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  ChatServer.vcxproj -> C:\Users\User\source\repos\ChatServer\x64\Debug\ChatServer.exe
