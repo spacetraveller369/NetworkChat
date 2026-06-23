@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\ChatServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67E0466C-4109-40A7-AA65-1F707B13DCC3}|..\\ChatClient\\ChatClient.vcxproj|C:\\Users\\User\\source\\repos\\ChatClient\\ChatClient.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84AB5AF9-91E3-4D85-90B8-AA0F3E703B91}|ChatServer.vcxproj|C:\\Users\\User\\source\\repos\\ChatServer\\ChatServer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{84AB5AF9-91E3-4D85-90B8-AA0F3E703B91}|ChatServer.vcxproj|solutionrelative:ChatServer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatClient.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ChatClient\\ChatClient.cpp",
+              "RelativeDocumentMoniker": "..\\ChatClient\\ChatClient.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ChatClient\\ChatClient.cpp",
+              "RelativeToolTip": "..\\ChatClient\\ChatClient.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-23T11:04:28.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatServer.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ChatServer\\ChatServer.cpp",
+              "RelativeDocumentMoniker": "ChatServer.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ChatServer\\ChatServer.cpp",
+              "RelativeToolTip": "ChatServer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-23T11:00:18.149Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
